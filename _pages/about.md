@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Diego Radillo's Academic Website"
+title: "Diego's Website"
 excerpt: "About me"
 author_profile: true
 redirect_from: 
@@ -8,8 +8,6 @@ redirect_from:
   - /about.html
 ---
 
-*Sep 2026 - Currently under construction.*
+*Dec 2026*
 
-On this page I will log the academic work in which I participate, provide my contact information and links to the repositories of my coding projects.
-
-**Publications**, **Projects**, **Talks** and **CV** tabs are now populated. Contact links are avaible on the left panel.
+Welcome to my website. Here you can find my [**Publications**](https://diegorad.github.io/publications/), [**Projects**](https://diegorad.github.io/portfolio/), [**Talks**](https://diegorad.github.io/talks/) and [**CV**](https://diegorad.github.io/talks/). Contact links are available on the left panel.
