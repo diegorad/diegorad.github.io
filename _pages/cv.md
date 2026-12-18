@@ -34,6 +34,7 @@ Skills
   * Ultra-high vacuum systems
   * Microscopy
   * X-ray spectroscopy
+  * Process automatization
 * Development of computational models
 * Data analysis
 * Numerical methods
