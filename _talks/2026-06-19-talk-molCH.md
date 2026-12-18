@@ -1,5 +1,5 @@
 ---
-title: "Towards better 2D metal-organic magnets: The roles of finite 2D lattices and defects unraveled by Ising Monte Carlo simulations"
+title: "The roles of finite 2D lattices and defects unraveled by Ising Monte Carlo simulations"
 collection: talks
 type: "Talk"
 permalink: /talks/2026-06-19-talk-molCH
