@@ -6,5 +6,5 @@ permalink:
 date: 2025-03-05
 venue: 'Advanced Science'
 paperurl:
-excerpt: "This work details the formation, structure, and magnetic behavior of a single-layer 2D metalorganic coordination network made of Ni atoms and tetracyanoethylene (TCNE) molecules."
+excerpt: "This work details the formation, structure, and magnetic behavior of a ferromagnetic single-layer 2D metalorganic coordination network made of Ni atoms and tetracyanoethylene molecules."
 ---
