@@ -2,8 +2,8 @@
 title: "Interaction of conflicting magnetic anisotropies in 2D metal-organic networks"
 collection: talks
 type: "Poster"
-permalink: /talks/2025-08-17-poster-SpinQuest
-venue: "SpinQueST"
-date: 2025-08-17
-location: "Ascona, Switzerland"
+<!--permalink: /talks/2024-02-02-poster-SAOG-->
+venue: "The Swiss Surface and Interface Symposium (SAOG)"
+date: 2024-02-02
+location: "Friburg,, Switzerland"
 ---
