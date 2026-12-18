@@ -16,9 +16,9 @@ author_profile: true
   {% assign main_talk = group.items.first %}
   <div class="list__item">
     <article class="archive__item" itemscope itemtype="http://schema.org">
-      <h2 class="archive__item-title" itemprop="headline">
-        <a href="{{ base_path }}{{ main_talk.url }}" rel="permalink">{{ group.name }}</a>
-      </h2>
+		<h2 class="archive__item-title" itemprop="headline">
+		  {{ group.name }}
+		</h2>
 
       {% if main_talk.excerpt %}
         <p class="archive__item-excerpt" itemprop="description">{{ main_talk.excerpt | markdownify }}</p>
