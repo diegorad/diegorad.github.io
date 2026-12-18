@@ -18,8 +18,11 @@ Education
 
 Work experience
 ======
+* 2023 - Present : Doctoral assistant
+	* Ecole polytechnique fédérale de Lausanne (EPFL), Switzerland.
+
 * 2018 - 2019, 2021 - 2022 : High-school teacher
-  * Instituto Tecnológico de Monterrey, Campus Guadalajara
+	* Instituto Tecnológico de Monterrey, Campus Guadalajara
   
 Skills
 ======
@@ -30,9 +33,14 @@ Skills
 * Lab skills
   * Ultra-high vacuum systems
   * Microscopy
-* Development of computatiional models
+  * X-ray spectroscopy
+* Development of computational models
 * Data analysis
+* Numerical methods
+* Statistics
+* Technical writing and data visualization
 * Analog and digital electronics
+* Hands-on mechanical and electronic habilities
 
 Publications
 ======
