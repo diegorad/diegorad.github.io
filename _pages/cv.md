@@ -42,9 +42,23 @@ Publications
   
 Talks
 ======
-  <ul>{% for post in site.talks %}
-    {% include archive-single-talk-cv.html %}
-  {% endfor %}</ul>
+{% assign sorted_talks = site.talks | sort: "date" | reverse %}
+{% assign grouped_talks = sorted_talks | group_by: "title" %}
+
+<ul>
+{% for group in grouped_talks %}
+  <li>
+    <strong>{{ group.name }}</strong>
+    <ul>
+      {% for talk in group.items %}
+        <li>
+          {{ talk.type }}, {{ talk.venue }}{% if talk.location %}, {{ talk.location }}{% endif %} ({{ talk.date | date: "%Y" }})
+        </li>
+      {% endfor %}
+    </ul>
+  </li>
+{% endfor %}
+</ul>
   
 <!--Teaching-->
 <!--======-->
