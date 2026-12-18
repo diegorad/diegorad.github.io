@@ -30,7 +30,6 @@ author_profile: true
             <strong>{{ talk.type }}</strong>, {{ talk.venue }}
             {% if talk.location %} ({{ talk.location }}){% endif %}
             &mdash; <time datetime="{{ talk.date | date_to_xmlschema }}">{{ talk.date | date: "%B %d, %Y" }}</time>
-            (<a href="{{ base_path }}{{ talk.url }}">details</a>)
           </li>
         {% endfor %}
       </ul>
